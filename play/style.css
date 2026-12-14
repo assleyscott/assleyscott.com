@@ -161,3 +161,16 @@ body.retro #scene{image-rendering:pixelated}
 body.flash::before{content:'';position:fixed;inset:0;background:#fff;z-index:70;pointer-events:none;animation:flash .35s ease-out forwards}@keyframes flash{from{opacity:.9}to{opacity:0}}
 /* vehicle switch in the pause menu */
 #card .btn.wide{display:block;width:100%;margin-top:10px}
+/* t540u layout QA fixes: the badge chips sit below the location card on touch (no 5px overlap); the second action pill is a 44px tap target;
+   on phones the race HUD drops below the Romeo card and badge chips, and the toast drops below the race HUD */
+@media (pointer:coarse){.hud-bl{top:calc(84px + var(--safe-t))}#act2{min-height:44px}}
+@media (max-width:560px){#race-hud{top:calc(142px + var(--safe-t))}#toast{top:calc(226px + var(--safe-t))}}
+/* second layout pass (measured at 1440-360px, portrait + landscape, Chromium + WebKit) */
+#act2{min-height:44px}
+@media (min-width:561px) and (max-width:900px){#race-hud{top:calc(70px + var(--safe-t))}}
+@media (pointer:coarse) and (max-width:560px){#act{bottom:calc(168px + var(--safe-b))}#act2{bottom:calc(224px + var(--safe-b))}}
+@media (max-width:380px){.hud-tl{gap:8px}.logo{width:40px;height:40px}.hud-tr{gap:6px}.hud-tr button{min-width:40px;height:40px;padding:0 8px}#btn-tod{width:40px}#pup-card{max-width:166px}}
+@media (max-width:380px){#race-hud{top:calc(154px + var(--safe-t))}#toast{top:calc(234px + var(--safe-t))}}
+@media (max-height:420px) and (min-width:561px) and (max-width:900px){#race-hud{top:calc(62px + var(--safe-t))}#rh-name{margin-bottom:3px;padding:4px 8px}#race-hud span{font-size:17px;padding:6px 9px;min-width:50px}}
+@media (pointer:coarse) and (max-height:420px){#act{bottom:calc(18px + var(--safe-b))}#act2{bottom:calc(74px + var(--safe-b))}}
+@media (pointer:coarse) and (min-width:561px) and (min-height:421px){#toast{bottom:calc(238px + var(--safe-b,0px))}} /* tablet: keep the toast clear of #act/#act2 */
