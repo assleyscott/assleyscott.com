@@ -159,3 +159,5 @@ body.retro #scene{image-rendering:pixelated}
 
 .secrets{list-style:none;margin:0;padding:0;display:grid;gap:8px}.secrets li{padding:10px 12px;border-radius:12px;background:rgba(29,29,29,.05)}.secrets li b{display:block;font:400 16px/1.2 Anton,Impact,sans-serif;letter-spacing:.04em}.secrets li span{font-size:13px;opacity:.75}.secrets li.got{background:rgba(191,8,8,.18)}
 body.flash::before{content:'';position:fixed;inset:0;background:#fff;z-index:70;pointer-events:none;animation:flash .35s ease-out forwards}@keyframes flash{from{opacity:.9}to{opacity:0}}
+/* vehicle switch in the pause menu */
+#card .btn.wide{display:block;width:100%;margin-top:10px}
