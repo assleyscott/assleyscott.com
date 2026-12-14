@@ -15,10 +15,10 @@ html.ascur-mouse #ascur{display:block}
  html.ascur-hide,html.ascur-hide *{cursor:none!important}
  html.ascur-mouse .cur{display:none!important} /* superseded legacy ring */
 @media (prefers-reduced-motion:reduce){#ascur,#ascur i,#ascur .wk{transition:none!important;animation:none!important}}
-</style></head>
+</style><style>.arw{overflow:visible}.arw-t{display:inline-block;width:.78em;height:.78em;vertical-align:-.08em;margin:0 .12em}</style></head>
 <body>
 <canvas id="scene" tabindex="0" aria-label="M93 City, a 3D world. Drive with WASD or arrow keys. Enter interacts. Escape opens the menu, which has every feature as buttons."></canvas>
-<div id="loader"><div class="ld-in"><p class="ld-k">ASR · M93 CITY</p><h1>ROMEO'S<br>ROAD TRIP</h1><p class="ld-s">A toy world. Eight places. Forty-five patches.</p><div class="ld-bar"><i id="load-bar"></i></div><p id="load-txt" class="ld-t">Loading</p><button id="start" type="button">START ▸</button><p class="ld-n">Sound is off until you switch it on.</p></div></div>
+<div id="loader"><div class="ld-in"><p class="ld-k">ASR · M93 CITY</p><h1>ROMEO'S<br>ROAD TRIP</h1><p class="ld-s">A toy world. Eight places. Forty-five patches.</p><div class="ld-bar"><i id="load-bar"></i></div><p id="load-txt" class="ld-t">Loading</p><button id="start" type="button">START <svg class="arw arw-r arw-t" viewBox="-90 -30 340 340" aria-hidden="true" focusable="false"><g transform="rotate(180 80 140)"><path d="M0 140L150 0L112 140L150 280Z" style="fill:currentColor;stroke:currentColor;stroke-width:22px;stroke-linejoin:round;stroke-linecap:round"/></g></svg></button><p class="ld-n">Sound is off until you switch it on.</p></div></div>
 <div id="hud" hidden>
  <div class="hud-tl"><a class="logo" href="/" aria-label="Back to the ASR site">ASR</a><div class="loc"><span id="hud-loc">M93 CITY</span><div id="energy" aria-hidden="true"><i></i></div><div id="wanted" title="Wanted level: knock things over to raise it"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></div></div></div>
  <div class="hud-tr"><button id="btn-sound" type="button" aria-pressed="false" aria-label="Sound (M)"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16 8c1.5 1.2 1.5 6.8 0 8M18.5 5.5c3 2.5 3 10.5 0 13"/></svg></button><button id="btn-tod" type="button" aria-label="Time of day (L)"><i></i></button><button id="btn-map" type="button" aria-label="Map (N)">MAP</button><button id="btn-reset" type="button" aria-label="Respawn (R)">↺</button><button id="btn-menu" type="button" aria-label="Menu (Esc)">MENU</button></div>
