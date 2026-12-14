@@ -104,6 +104,11 @@ button:focus{outline:none}button:focus-visible,a:focus-visible,input:focus-visib
  .touch button{width:76px;height:76px;border-radius:50%;border:0;background:rgba(255,255,255,.9);box-shadow:0 6px 0 -1px rgba(29,29,29,.25),0 10px 24px rgba(29,29,29,.2);font:400 14px/1 Anton,Impact,sans-serif;letter-spacing:.06em;touch-action:none}
  .touch button[data-hold=boost]{background:var(--signal);color:#fff;width:84px;height:84px}
  .touch button.down{transform:translateY(3px) scale(.95);box-shadow:0 2px 0 -1px rgba(29,29,29,.25)}
+ /* t573u REVERSE: hold to brake, then back up (the site's arrow, pointing back) */
+ .touch button.t-rev{width:66px;height:66px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:var(--ink);color:#fff;font-size:11px;letter-spacing:.08em}
+ .touch .t-rev .arw{width:20px;height:20px}
+ .touch .t-rev.down{background:#000}
+ @media (max-width:370px){.touch{gap:8px;right:calc(10px + var(--safe-r))}.touch button{width:66px;height:66px}.touch button[data-hold=boost]{width:74px;height:74px}.touch button.t-rev{width:58px;height:58px;font-size:10px}}
  #act{bottom:calc(122px + var(--safe-b))}
  .hud-bl{bottom:auto;top:calc(70px + var(--safe-t))}
 }
